@@ -6,7 +6,7 @@ main {
   max-width: 600px;
 }
 
-.grid a[role="button"] {
+.grid a[role='button'] {
   display: inline-block;
   width: 100%;
 }
@@ -45,12 +45,13 @@ main {
           ></span
         ></strong
       ><br /><br />
-      <span style="font-size: 80%">fiction, short, 9 min</span
-      ><br /><br /><br />
+      <span style="font-size: 80%">fiction, short, 9 min</span><br /><br /><br />
       Premiere at 62. Solothurner Filmtage:<br /><br /><br />
-      21.01.2027 at 20:15 in Canva Club — <a href="" target="_blank">tickets</a
+      21.01.2027 at 20:15 in Canva Club —
+      <a href="https://sft.ticketack.com/screening/buy/10991?lang=de" target="_blank">tickets</a
       ><br /><br /><br />
-      24.01.2027 at 17:30 in Canva — <a href="" target="_blank">tickets</a>
+      24.01.2027 at 17:30 in Canva —
+      <a href="https://sft.ticketack.com/screening/buy/11108?lang=de" target="_blank">tickets</a>
     </p>
     <p style="text-align: center">
       <br />
